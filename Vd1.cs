@@ -30,7 +30,11 @@ public class BadSchoolProgram {
 
             if (menu == 1) {
                 // Quản lý sinh viên
+<<<<<<< HEAD
                 int smenu = 100000;
+=======
+
+>>>>>>> a0768ba ( sua)
                 while (smenu != 9) {
                     System.out.println("--- QUAN LY SINH VIEN ---");
                     System.out.println("1. Them SV");
