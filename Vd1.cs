@@ -30,7 +30,7 @@ public class BadSchoolProgram {
 
             if (menu == 1) {
                 // Quản lý sinh viên
-                int smenu = 0;
+                int smenu = 100;
                 while (smenu != 9) {
                     System.out.println("--- QUAN LY SINH VIEN ---");
                     System.out.println("1. Them SV");
